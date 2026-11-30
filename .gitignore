@@ -1,0 +1,14 @@
+# ESP-IDF 构建产物
+build/
+managed_components/
+dependencies.lock
+sdkconfig
+sdkconfig.old
+
+# 编辑器
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
