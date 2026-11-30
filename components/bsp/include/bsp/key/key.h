@@ -43,7 +43,7 @@ typedef void (*bsp_key_cb_t)(bsp_key_id_t key, key_event_t event, void *user_ctx
 /* ---------------- 消抖与扫描参数（可按需调整） ---------------- */
 #define BSP_KEY_SCAN_PERIOD_MS  10   /**< 扫描周期 */
 #define BSP_KEY_DEBOUNCE_MS     20   /**< 消抖时间（连续稳定多久才认可） */
-#define BSP_KEY_LONG_PRESS_MS   1000 /**< 长按判定时间 */
+#define BSP_KEY_LONG_PRESS_MS   2000 /**< 长按判定时间（进入 AP 配网） */
 
 /**
  * @brief 初始化按键：配置 GPIO 输入（低电平有效，内部上拉）并创建扫描任务

@@ -1,0 +1,22 @@
+menu "WiFi Manager"
+
+    choice WIFI_AP_POLICY
+        prompt "Policy when long-press enters AP provisioning"
+        default WIFI_AP_POLICY_KEEP
+        help
+            Controls what happens to the WiFi credentials in NVS when the user
+            long-presses the key (2s) to enter AP provisioning mode.
+
+            KEEP: keep the old credentials. Submitting a new SSID/password in
+                  the provisioning page overwrites them. A power-cycle without
+                  provisioning still retries the old network.
+            CLEAR: erase the old credentials before entering AP. A power-cycle
+                   without provisioning boots straight into AP provisioning.
+
+        config WIFI_AP_POLICY_KEEP
+            bool "KEEP: keep NVS credentials"
+        config WIFI_AP_POLICY_CLEAR
+            bool "CLEAR: erase NVS credentials"
+    endchoice
+
+endmenu

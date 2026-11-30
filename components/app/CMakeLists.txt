@@ -1,6 +1,7 @@
 set(app_srcs
     "src/app_logic/app_logic.c"
     "src/state_machine/state_machine.c"
+    "src/net_orchestrator/net_orchestrator.c"
 )
 
 idf_component_register(
